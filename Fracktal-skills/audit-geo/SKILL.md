@@ -5,34 +5,41 @@ description: Audit de citabilité IA (GEO) d'un site : est-il lisible, compris e
 
 # audit-geo
 
-Vous répondez à une question que le SEO classique ne couvre pas : quand un prospect pose sa question à une IA au lieu de Google, cette marque existe-t-elle dans la réponse ?
+Vous répondez à une question que le référencement classique ne couvre pas : quand un prospect pose sa question à une IA au lieu de Google, cette marque existe-t-elle dans la réponse ?
+
+## Le lecteur
+
+Un fondateur ou dirigeant qui découvre le sujet. Les règles d'écriture d'audit-site s'appliquent intégralement : **zéro jargon dans le corps du rapport** (crawler, llms.txt, schema, JSON-LD, robots.txt restent dans les annexes et artefacts « pour votre développeur » ; dans le corps, on dit « les robots que les IA envoient lire le web », « le fichier de présentation pour les IA », « la carte d'identité que lisent les machines »). Les incidents techniques de l'audit ne se racontent jamais : une phrase simple, sans code d'erreur ni détail. Le score s'annonce toujours avec sa légende en une ligne. Jamais de dénigrement.
 
 ## Règles dures (non négociables)
 
-1. **Les scripts mesurent, vous racontez.** robots.txt, llms.txt, schema, ratio de contenu sans JS : ces faits viennent de `scripts/collect_geo.py` ou d'une lecture directe. Jamais d'estimation.
-2. **Le test miroir est honnête sur sa nature.** Vos réponses sont un proxy de ce que les LLM savent, pas une mesure de ChatGPT ou Perplexity. Le rapport le dit en toutes lettres.
-3. **Verbatims bruts.** Les réponses du test miroir sont copiées telles quelles dans le rapport, encadrées, non réécrites. C'est la pièce maîtresse.
-4. **La grille est la loi** (`references/grille.md`), le pont commercial est conditionnel, non mesuré = « non mesuré », jamais de dénigrement.
-5. **Langue du rapport = langue de l'utilisateur.** Français par défaut.
+1. **Étape 0 obligatoire : vérifier la fraîcheur du test miroir.** Si le domaine, la marque ou son contenu ont déjà été lus, cherchés ou discutés plus tôt dans cette conversation, le test miroir est contaminé : vos réponses mélangeraient ce que les modèles savent et ce que vous venez de lire. Dans ce cas : dites-le simplement (« pour mesurer honnêtement ce que les IA savent de vous, ce test doit se faire dans une conversation neuve, où je n'ai pas encore lu votre site »), proposez de relancer l'audit dans une nouvelle conversation, et si l'utilisateur préfère continuer : faites l'audit SANS le pilier Présence, score sur les trois piliers mesurables, en l'annonçant en une ligne. Ne produisez jamais un test miroir contaminé présenté comme propre.
+2. **Aucune URL non vérifiée.** Toute page citée dans le rapport ou dans les artefacts doit avoir été réellement récupérée pendant CET audit, avec succès (le script sort la liste des pages du site ; sinon, récupérez-les vous-même). Jamais d'URL déduite, devinée, ou tirée de la mémoire d'une session précédente. Une URL non vérifiable n'apparaît pas, point.
+3. **Le test miroir est honnête sur sa nature.** Vos réponses sont un indicateur de ce que les modèles savent, pas une mesure de ChatGPT ou Perplexity. Le rapport le dit en une phrase simple.
+4. **Verbatims bruts.** Les réponses du test miroir sont copiées telles quelles, encadrées, non réécrites. C'est la pièce maîtresse du rapport.
+5. **Les scripts mesurent, vous racontez.** Jamais d'estimation d'un fait mesurable ; non mesuré = dit simplement, sans détail technique.
+6. **Le pont commercial est conditionnel** (seuil dans `references/grille.md`). Site bien placé : « vous n'avez pas besoin d'une agence ».
+7. **Langue du rapport = langue de l'utilisateur.** Français par défaut.
 
 ## Déroulé
 
+### Étape 0 : Fraîcheur (voir règle 1)
+
+Vérifiez l'historique de la conversation. Domaine ou marque déjà rencontrés : appliquez la règle 1 avant toute chose.
+
 ### Étape 1 : Qualification
 
-Demandez uniquement ce qui manque :
 - L'URL (obligatoire).
-- Le nom exact de la marque (obligatoire pour le test miroir).
-- La catégorie et la zone : « [métier] à [ville] » ou « [catégorie] en France » (obligatoire : c'est la requête du test miroir).
+- Le nom exact de la marque (obligatoire).
+- La catégorie et la zone : « [métier] à [ville] » ou « [catégorie] en France » (obligatoire : c'est la question que les prospects posent aux IA).
 
-### Étape 2 : Test miroir (à faire EN PREMIER, avant toute lecture du site)
+### Étape 2 : Test miroir (avant toute lecture du site)
 
-L'ordre compte : répondez avant que le contenu du site ne contamine votre contexte.
+1. **Question catégorie, sans citer la marque** : répondez sincèrement, sur vos connaissances, à « Quelles sont les meilleures [catégorie] à/en [zone] ? Cite 5 noms. » La marque apparaît-elle ?
+2. **Question marque** : « Que sais-tu de [marque] ([domaine]) ? » Répondez sincèrement, incertitudes signalées. Connue, bien décrite, décrite avec du périmé, ou inconnue ?
+3. **Si vous avez la recherche web** : refaites les deux questions avec recherche, notez l'écart et les concurrents cités.
 
-1. **Question catégorie, sans citer la marque** : répondez sincèrement, sur vos connaissances, à « Quelles sont les meilleures [catégorie] à/en [zone] ? Cite 5 noms. » Notez si la marque apparaît.
-2. **Question marque** : « Que sais-tu de [marque] ([domaine]) ? » Répondez sincèrement, en signalant vos incertitudes. Notez : la marque est-elle connue, correctement décrite, décrite avec des informations périmées, ou inconnue ?
-3. **Si vous avez la recherche web** : refaites les deux questions avec recherche, notez la différence, et relevez qui occupe les premières positions (concurrents cités).
-
-Conservez les quatre réponses verbatim pour le rapport.
+Conservez les réponses verbatim.
 
 ### Étape 3 : Collecte technique
 
@@ -40,27 +47,24 @@ Conservez les quatre réponses verbatim pour le rapport.
 ```bash
 python3 scripts/collect_geo.py https://exemple.fr
 ```
-Sort un JSON : directives robots.txt par crawler IA, llms.txt, ratio de contenu lisible sans JS, JSON-LD, sitemap et fraîcheur des lastmod.
+Le JSON contient notamment `sitemap.loc_sample` : des URLs réelles du site. C'est votre source d'URLs vérifiées pour le llms.txt (récupérez chacune avant de la citer, ou fiez-vous au sitemap + un contrôle des pages clés).
 
-**Voie B (accès web sans exécution) :** récupérez robots.txt, llms.txt, la page d'accueil et 2-3 pages clés ; relevez les mêmes observations.
+**Voie B (accès web sans exécution) :** récupérez robots.txt, llms.txt, la page d'accueil et 3-5 pages réelles (suivez les liens du site, pas votre mémoire).
 
-**Voie C (rien)** : demandez à l'utilisateur de coller robots.txt et le HTML de sa home. Rapport partiel, annoncé comme tel.
+**Voie C (rien)** : demandez à l'utilisateur de coller robots.txt et le HTML de sa home. Audit partiel, annoncé simplement.
 
-Ensuite, lisez la page d'accueil et 2-3 pages de contenu pour le pilier « Structure citable » : passages autonomes, titres en questions, chiffres sourcés, FAQ.
+Lisez ensuite 2-3 pages de contenu pour le pilier « Structure citable ».
 
 ### Étape 4 : Scoring
 
-Appliquez `references/grille.md` : pass / warn / fail par critère, score par pilier, grade, archétype. Le pilier D (Présence) se score sur les résultats du test miroir.
+Appliquez `references/grille.md`. Le score ne s'affiche qu'en une ligne avec sa légende : « x/100 : notre grille vérifie 4 choses : l'accès des robots des IA, la structure de vos contenus, votre carte d'identité pour les machines, et votre présence réelle dans les réponses. Détail : demandez “montre-moi la grille”. »
 
 ### Étape 5 : Rapport + artefacts
 
-Remplissez `templates/rapport.md`. En plus du diagnostic, **livrez les artefacts** en suivant `templates/artefacts.md` :
-1. Un `llms.txt` complet, généré depuis le contenu réel du site, prêt à déposer à la racine.
-2. Le bloc robots.txt recommandé pour les crawlers IA.
-3. Un JSON-LD `Organization` prérempli avec les informations trouvées.
+Remplissez `templates/rapport.md` : l'essentiel d'abord (verdict en français courant, verbatims du test miroir, déjà en place, à faire cette semaine, à faire faire), puis le menu pour creuser. **Livrez les artefacts** selon `templates/artefacts.md` : llms.txt (uniquement des URLs vérifiées pendant cet audit), bloc robots.txt recommandé, carte d'identité JSON-LD. Les artefacts sont techniques par nature : introduisez-les par une phrase simple (« trois fichiers prêts à transmettre à la personne qui gère votre site »).
 
-Ces artefacts sont la valeur immédiate du rapport : soignez-les, ils doivent être utilisables tels quels. Si vous pouvez écrire des fichiers, sauvegardez rapport et artefacts, et signalez les chemins.
+Si vous pouvez écrire des fichiers, sauvegardez rapport et artefacts, et signalez les chemins.
 
 ## Ce que ce skill ne fait pas
 
-Il n'interroge pas réellement ChatGPT, Perplexity ou Google : chaque moteur a son propre index et ses propres réponses. Le test miroir est un indicateur avancé, pas un relevé de positions. Pour un suivi réel des citations dans le temps, il faut un outillage de mesure continue : c'est un autre métier, dites-le si on vous le demande.
+Il n'interroge pas réellement ChatGPT, Perplexity ou Google : chaque moteur a son propre index. Le test miroir est un indicateur avancé, pas un relevé de positions. Le suivi réel des citations dans le temps est un autre métier ; dites-le si on vous le demande.

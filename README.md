@@ -18,7 +18,7 @@ Trois skills Claude gratuits pour auditer un site comme le ferait une agence : p
 
 ```bash
 git clone https://github.com/fracktalstud/fracktal-audit.git
-cp -r fracktal-audit/skills/* ~/.claude/skills/
+cp -r fracktal-audit/Fracktal-skills/* ~/.claude/skills/
 ```
 
 Ou via le marketplace de plugins :
@@ -62,7 +62,8 @@ Audite mon concurrent https://rival.fr
 1. **Les scripts mesurent, le modèle raconte.** Tout ce qui est mesurable (Core Web Vitals, balises, robots.txt, schema) passe par des scripts déterministes ou des seuils publics écrits dans `references/grille.md`. Deux personnes qui auditent le même site obtiennent le même score.
 2. **Rien n'est envoyé à Fracktal.** L'audit tourne entièrement chez vous. Les seules requêtes sortantes vont vers le site audité et l'API publique PageSpeed Insights de Google.
 3. **Le pont commercial est conditionnel.** La section « la suite » ne propose Fracktal que si un seuil objectif est franchi. Un site sain reçoit : « vous n'avez pas besoin d'une agence ».
-4. **Jamais d'invention.** Une valeur non mesurée est marquée « non mesuré », jamais estimée.
+4. **Jamais d'invention.** Une valeur non mesurée est marquée « non mesuré », jamais estimée. Une page non visitée pendant l'audit n'est jamais citée.
+5. **Le rapport parle business, pas technique.** Il est écrit pour un dirigeant : l'essentiel en une page, en langage courant. Le détail technique existe, sur demande : « rédige le message pour mon développeur ».
 
 ## Limites avouées
 

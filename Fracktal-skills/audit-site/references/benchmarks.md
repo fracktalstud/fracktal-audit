@@ -29,6 +29,19 @@ Un hero raté (C1 fail) se chiffre en taux de rebond : « un visiteur qui ne com
 **Accessibilité → risque et audience.**
 15 à 20 % des visiteurs ont une limitation durable ou situationnelle (chiffres OMS/WebAIM, ordre de grandeur). En France, l'obligation d'accessibilité s'étend au privé (secteurs concernés par l'European Accessibility Act depuis 2025) : le signaler comme point de conformité à vérifier avec un juriste, sans jouer à l'avocat.
 
+## Coûts moyens du marché par chantier (pour l'encart « À faire faire »)
+
+Fourchettes constatées sur le marché français des agences web (2026), à présenter comme des ordres de grandeur. Le rapport associe chaque chantier structurel détecté à sa ligne.
+
+| Chantier | Déclencheurs typiques (critères) | Prix marché | Durée typique |
+|---|---|---|---|
+| Refonte technique (vitesse, structure, fondations) | A1, A3, A6, B7, B8 en fail | 5 000 à 15 000 € | 4 à 8 semaines |
+| Refonte complète (design + conversion + technique) | C1 + un pilier technique en fail | 15 000 à 30 000 € | 6 à 10 semaines |
+| Landing page ou page d'offre dédiée | C1/C4 en fail sur un site sinon sain | à partir de 2 500 € | 1 à 2 semaines |
+| Migration depuis WordPress/Wix avec préservation du référencement | B7, B8 + plateforme vieillissante | 5 000 à 15 000 € | 3 à 6 semaines |
+| Mise en conformité accessibilité | D1, D4 en fail | 3 000 à 10 000 € | 2 à 4 semaines |
+| Maintenance et améliorations continues | site sain à faire vivre | à partir de 1 500 €/mois | en continu |
+
 ## Quick wins : temps estimés
 
 | Correction | Temps typique |

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 (2026-08-26)
+
+Refonte des rapports après tests réels : le lecteur cible est un dirigeant qui ne connaît pas le web.
+
+- **Tous les skills** : jargon banni du corps des rapports (traduction en langage business, annexes techniques sur demande via « rédige le message pour mon développeur ») ; les incidents techniques de l'audit ne sont plus racontés (une phrase simple maximum, jamais de code d'erreur) ; tout score s'annonce avec sa légende en une ligne ; section « déjà en place » valorisant ce qui est bien fait ; rapport en deux temps : l'essentiel en une page + un menu de demandes à copier-coller pour creuser.
+- **audit-site** : encart « À faire faire » avec fourchettes de prix du marché par chantier (table dans references/benchmarks.md).
+- **audit-concurrent** : refonte complète en chasse aux bonnes pratiques. Exploration imposée de 5 à 10 pages intérieures, checklist des mécanismes commerciaux (assistants, calculateurs, pages par persona, comparateurs, preuves, transparence prix…), rapport centré sur la « liste de courses » à copier avec page source et mode d'adaptation, interdiction du détail cosmétique, fin conversationnelle (3 prochaines actions + propositions d'exécution immédiate).
+- **audit-geo** : étape 0 de fraîcheur (si le domaine a déjà été lu dans la conversation, le test miroir est annoncé contaminé et retiré du score, relance en conversation neuve proposée) ; interdiction de citer une URL non récupérée pendant l'audit (anti-hallucination) ; le script sort `sitemap.loc_sample`, des URLs réelles du site pour construire le llms.txt.
+- **Structure** : `skills/` renommé `Fracktal-skills/` ; les zips par skill vivent en assets de release uniquement.
+
 ## 0.1.0 (2026-08-26)
 
 - Version initiale : `audit-site`, `audit-geo`, `audit-concurrent`.

@@ -1,10 +1,15 @@
 {
   "name": "fracktal-audit",
-  "description": "Auditez votre site comme une agence : performance, SEO technique, conversion, citabilité IA (GEO), et audit de concurrent. Rapports scorés, seuils publics, quick wins actionnables. Par Fracktal Studio.",
-  "version": "0.1.0",
+  "description": "Auditez votre site comme une agence : vitesse, visibilité Google, conversion, citabilité IA (GEO), et analyse de concurrent orientée bonnes pratiques. Rapports en langage business, quick wins actionnables. Par Fracktal Studio.",
+  "version": "0.2.0",
   "author": {
     "name": "Fracktal Studio",
     "email": "romain@fracktal.io",
     "url": "https://fracktal.io"
-  }
+  },
+  "skills": [
+    "./Fracktal-skills/audit-site",
+    "./Fracktal-skills/audit-geo",
+    "./Fracktal-skills/audit-concurrent"
+  ]
 }

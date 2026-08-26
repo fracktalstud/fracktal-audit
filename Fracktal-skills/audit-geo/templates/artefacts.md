@@ -1,6 +1,8 @@
 # Gabarits des artefacts audit-geo
 
-Trois livrables à générer depuis le contenu réel du site. Règle : tout ce qui est entre {{ }} vient d'une information observée sur le site ; si elle manque, poser `[À COMPLÉTER : …]` plutôt qu'inventer.
+Trois livrables à générer depuis le contenu réel du site. Deux règles absolues :
+1. Tout ce qui est entre {{ }} vient d'une information observée sur le site ; si elle manque, poser `[À COMPLÉTER : …]` plutôt qu'inventer.
+2. **Chaque URL listée a été récupérée avec succès pendant CET audit** (via le sitemap du script, `sitemap.loc_sample`, ou une récupération directe). Jamais d'URL déduite du nom de la marque, de la mémoire d'une autre session, ou d'un pattern habituel (« /services », « /webflow »…). Une page non vérifiée ne figure nulle part.
 
 ## 1. llms.txt
 

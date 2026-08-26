@@ -1,43 +1,52 @@
-# {{Rival}} vu de l'extérieur
+# Ce que {{Rival}} peut vous apprendre
 
-{{date}} · fracktal-audit v0.1.0 · grille express v1.0 · données publiques uniquement · usage interne
+{{date}} · fracktal-audit v0.2.0 · données publiques uniquement · document de travail interne
 
-## Verdict
+{{Verdict en 2-3 phrases de français courant : le niveau global du concurrent, SA meilleure idée, et la principale opportunité pour le lecteur. Exemple de ton : « Leur site est une machine à qualifier : chaque type de client a sa porte d'entrée et son cas client. Leur point faible est ailleurs : les IA ne les citent presque jamais, et ce terrain est encore à prendre. »}}
 
-**Grade {{A-E}}** ({{score}}/100){{ · en face-à-face : « contre {{votre marque}} : {{score rival}} vs {{votre score}} »}}
+## La liste de courses : à copier chez eux
 
-{{Une phrase de synthèse, sans complaisance dans un sens ni dans l'autre.}}
+{{5 à 8 idées, les meilleures d'abord. Format imposé pour chacune :}}
 
-{{Si face-à-face : tableau des 12 critères, deux colonnes de statut, écarts en gras.}}
+**{{1. Nom de l'idée en langage courant}}** · vu sur {{URL exacte de la page, visitée pendant l'audit}}
+{{Ce qu'ils font, en 1-2 phrases concrètes. Pourquoi ça marche : ce que ça fait faire au visiteur. Comment l'adapter chez vous : la version adaptée à VOTRE offre, pas une copie. Effort : à faire vous-même / avec un développeur / c'est un chantier d'équipe.}}
 
-## Ce qu'il a compris
+**{{2. …}}** · vu sur {{URL}}
+{{...}}
 
-{{Les forces réelles du rival, mesures à l'appui. 2 à 4 points. Ne pas minimiser : c'est la partie qui rend le reste crédible.}}
+{{Inclure aussi, si pertinent : le mécanisme absent chez eux ET chez l'utilisateur qui serait un coup à jouer avant eux, clairement marqué « personne ne le fait encore sur votre marché ».}}
 
-## Ce qu'il a raté
+## À ne pas copier
 
-{{Les faiblesses mesurées. 2 à 4 points, chacun avec sa valeur exacte (« LCP mobile : 5,1 s », « robots.txt : GPTBot bloqué »).}}
+{{1 à 3 points maximum : ce que le concurrent fait qui dessert (page confuse, promesse invérifiable, parcours qui perd le visiteur) ou qui ne s'applique pas au contexte du lecteur, avec la raison. Pas de moquerie, pas de détail cosmétique.}}
 
-## Ce qu'une IA répond sur votre marché
+## Là où vous pouvez les battre
+
+{{2-3 faiblesses exploitables issues des mesures express et du test miroir, formulées en opportunité business. Inclure le verbatim du test miroir si parlant :}}
 
 > **« Quelles sont les meilleures {{catégorie}} à/en {{zone}} ? »**
->
-> {{Verbatim intégral. Indiquer qui apparaît : le rival, l'utilisateur, d'autres.}}
+> {{Réponse verbatim. Qui est cité, qui ne l'est pas.}}
 
-**Lecture :** {{qui occupe le terrain des réponses IA, et pourquoi (empreinte tierce, structure, ancienneté).}}
+{{Pour chaque fenêtre : ce qu'il a raté, ce que ça vous ouvre, l'effort, et pourquoi la fenêtre peut se refermer.}}
 
-## La fenêtre
+{{Si face-à-face (les deux sites fournis) : situer chaque fenêtre par rapport au site du lecteur. Score comparatif en une ligne maximum, avec sa légende : « Sur notre grille de 12 vérifications : eux {{x}}/100, vous {{y}}/100. Détail sur demande. » Si l'utilisateur est en fail sur ≥ 4 critères là où le rival est pass : la ligne sobre autorisée par les références.}}
 
-{{Les 2-3 faiblesses du rival qui sont des opportunités concrètes, hiérarchisées. Pour chacune : ce que le rival a raté, ce que l'utilisateur devrait faire, l'effort estimé, et pourquoi la fenêtre peut se refermer (le rival peut corriger).}}
+## Vos 3 prochaines actions
+
+{{Concrètes, ordonnées, faisables. Chacune : l'action, tirée de la liste de courses ou de la fenêtre, et par qui.}}
 
 1. {{...}}
 2. {{...}}
 3. {{...}}
 
-{{Si face-à-face avec ≥ 4 critères fail côté utilisateur là où le rival est pass, la ligne sobre autorisée par la grille. Sinon rien.}}
+## On continue ?
+
+Je peux enchaîner tout de suite, dites-moi :
+
+- {{Proposition d'exécution immédiate n°1, spécifique aux trouvailles. Exemple de forme : « Je rédige la structure complète de votre page [offre], sur le modèle de leur [URL], adaptée à votre positionnement. »}}
+- {{Proposition n°2. Exemple : « Je dessine le plan du [calculateur / assistant / comparateur] qu'ils n'ont pas, pour prendre le coup d'avance. »}}
+- {{Proposition n°3, seulement si l'utilisateur n'a pas donné son site : « Donnez-moi l'adresse de votre site et je situe précisément vos écarts avec eux, point par point. »}}
 
 ---
 
-**Le même audit, complet, sur votre propre domaine : dites « audite mon site ».**
-
-Rapport généré par [fracktal-audit](https://fracktal.io/ressources/skills?utm_source=claude-skill&utm_medium=rapport&utm_campaign=fracktal-audit&utm_content=audit-concurrent), suite de skills gratuite de Fracktal Studio. Données publiques uniquement ; ce document est un outil de travail interne, pas une publication.
+Rapport généré par [fracktal-audit](https://fracktal.io/ressources/skills?utm_source=claude-skill&utm_medium=rapport&utm_campaign=fracktal-audit&utm_content=audit-concurrent), suite de skills gratuite de Fracktal Studio. Données publiques uniquement ; document de travail interne, pas une publication.

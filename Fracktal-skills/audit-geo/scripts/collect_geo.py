@@ -246,9 +246,17 @@ def main():
         status, _, body = get_ok(sm)
         xml = body.decode("utf-8", errors="replace") if status == 200 else ""
         lastmods = re.findall(r"<lastmod>([^<]+)</lastmod>", xml)
+        locs = [x.strip() for x in re.findall(r"<loc>([^<]+)</loc>", xml)]
+        # Sitemap index : descendre d'un niveau pour obtenir des pages reelles
+        if locs and all(".xml" in u for u in locs[:5]):
+            s2, _, b2 = get_ok(locs[0])
+            if s2 == 200:
+                xml2 = b2.decode("utf-8", errors="replace")
+                locs = [x.strip() for x in re.findall(r"<loc>([^<]+)</loc>", xml2)] or locs
         result["sitemap"] = {
             "url": sm, "present": status == 200,
             "loc_count": len(re.findall(r"<loc>", xml)),
+            "loc_sample": locs[:15],
             "lastmod_count": len(lastmods),
             "lastmod_distinct": len(set(x[:10] for x in lastmods)),
             "lastmod_latest": max((x[:10] for x in lastmods), default=None),
