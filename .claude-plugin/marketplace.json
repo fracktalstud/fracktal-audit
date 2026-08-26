@@ -1,0 +1,15 @@
+{
+  "name": "fracktal-audit",
+  "owner": {
+    "name": "Fracktal Studio",
+    "email": "romain@fracktal.io",
+    "url": "https://fracktal.io"
+  },
+  "plugins": [
+    {
+      "name": "fracktal-audit",
+      "source": "./",
+      "description": "Trois skills d'audit gratuits : audit-site (CWV, SEO, conversion), audit-geo (citabilité par les IA), audit-concurrent (le même audit sur le domaine d'un rival)."
+    }
+  ]
+}
