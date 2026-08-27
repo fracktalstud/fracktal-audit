@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.0 (2026-08-27)
+
+La suite passe de 3 à 8 skills : un par territoire de Fracktal.
+
+- **audit-workflows** (nouveau) : interview guidée des processus internes, scoring d'automatisabilité sur 6 facteurs, coûts en heures/an avec calcul visible, recommandation au niveau le plus bas qui suffit.
+- **audit-design-system** (nouveau) : les 7 erreurs qui tuent les systèmes d'interface + le test AI-ready (4 destinataires : équipes, code, IA, accessibilité), audit sur pièces (Figma, tokens, captures, code) ou en interview.
+- **audit-memoire** (nouveau) : les 4 fuites de connaissance (décisions, départs, arrivées, conversations IA) + les 7 erreurs d'installation d'une mémoire d'entreprise ; sait dire qu'un dossier bien tenu suffit.
+- **audit-migration** (nouveau) : faut-il quitter sa plateforme ? Script de détection (WordPress, Wix, Squarespace, Shopify, Webflow, Framer…), inventaire du capital, interview de douleur d'édition ; le verdict « ne migrez pas » est un archétype à part entière.
+- **audit-contenu** (nouveau) : lecture réelle d'un échantillon du blog et des pages (aucune page non lue n'est citée), 4 familles (rythme, ciblage, qualité citable, conversion), et la liste justifiée des sujets qui manquent.
+- Tous les nouveaux skills suivent le modèle v0.3 : langage business, incidents jamais racontés, scores légendés, signatures Romain Bedel en tête et pied, pont commercial conditionnel avec prix du marché, menu « Pour creuser » avec renvois croisés entre skills.
+
 ## 0.3.0 (2026-08-27)
 
 - **Tous les rapports** : signature personnelle en tête et en pied (Romain Bedel, LinkedIn, fracktal.io), adaptée par skill ; invitation à suggérer des améliorations, discuter de l'audit, ou demander un skill sur mesure.

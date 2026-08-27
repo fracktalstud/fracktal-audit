@@ -6,11 +6,16 @@ Trois skills Claude gratuits pour auditer un site comme le ferait une agence : p
 
 ## Les modules
 
-| Module | Ce qu'il audite | Entrée |
+| Module | La question à laquelle il répond | Entrée |
 |---|---|---|
-| `audit-site` | Core Web Vitals, SEO technique, conversion, accessibilité. Score /100, archétype, quick wins. | Une URL |
-| `audit-geo` | Votre site est-il lisible et cité par ChatGPT, Claude, Perplexity ? Accès crawlers, structure citable, schema, test miroir. Livre un `llms.txt` généré. | Une URL + le nom de la marque |
-| `audit-concurrent` | Le même audit, pointé sur le domaine d'un concurrent. Ce qu'il a compris, ce qu'il a raté, la fenêtre. | L'URL du rival |
+| `audit-site` | Votre site tient-il la route ? Vitesse, visibilité Google, conversion, accessibilité. | Une URL |
+| `audit-migration` | Faut-il quitter WordPress, Wix ou votre plateforme ? Sait dire « ne migrez pas ». | Une URL |
+| `audit-geo` | Les IA (ChatGPT, Claude, Perplexity) vous citent-elles ? Livre un `llms.txt` généré. | Une URL + la marque |
+| `audit-contenu` | Votre blog sert-il à quelque chose ? Lecture sur pièces, sujets qui manquent. | Une URL |
+| `audit-concurrent` | Que fait votre concurrent de malin ? La liste de courses des idées à adapter. | L'URL du rival |
+| `audit-workflows` | Qu'est-ce que vos processus vous coûtent, et que faut-il automatiser ? | Une conversation |
+| `audit-design-system` | Vos interfaces partent-elles dans tous les sens ? Les 7 erreurs + le test AI-ready. | Figma, tokens, captures, ou conversation |
+| `audit-memoire` | Votre entreprise retrouve-t-elle ce qu'elle sait ? Vos agents IA ont-ils du contexte ? | Une conversation |
 
 ## Installation
 
@@ -33,9 +38,14 @@ Ou via le marketplace de plugins :
 Un .zip = un skill : ils s'installent un par un.
 
 1. Téléchargez le .zip du skill voulu (dernière version) :
-   [audit-site.zip](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-site.zip) ·
-   [audit-geo.zip](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-geo.zip) ·
-   [audit-concurrent.zip](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-concurrent.zip). Ne les décompressez pas.
+   [audit-site](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-site.zip) ·
+   [audit-migration](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-migration.zip) ·
+   [audit-geo](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-geo.zip) ·
+   [audit-contenu](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-contenu.zip) ·
+   [audit-concurrent](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-concurrent.zip) ·
+   [audit-workflows](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-workflows.zip) ·
+   [audit-design-system](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-design-system.zip) ·
+   [audit-memoire](https://github.com/fracktalstud/fracktal-audit/releases/latest/download/audit-memoire.zip). Ne les décompressez pas.
 2. Dans Claude : **Personnaliser → Compétences → Ajouter → Téléverser une compétence**, puis sélectionnez le .zip.
 3. Répétez pour chaque skill, puis ouvrez une nouvelle conversation : « Audite mon site https://votresite.fr ».
 
