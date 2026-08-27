@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (2026-08-27)
+
+- **Tous les rapports** : signature personnelle en tête et en pied (Romain Bedel, LinkedIn, fracktal.io), adaptée par skill ; invitation à suggérer des améliorations, discuter de l'audit, ou demander un skill sur mesure.
+- **audit-site** : nouvelle section « Quelques idées pour aller encore plus loin » (2-4 idées inspirées de ce qui marche ailleurs, ton « voilà ce que font les meilleurs ») + suggestion de lancer audit-concurrent sur 2-3 sites du marché ; « Pour creuser » réordonné : compléter l'analyse avec audit-concurrent et audit-geo d'abord (audit-geo en conversation neuve).
+- **audit-site/benchmarks** : retrait du chiffre « +160 % de trafic organique » des ancres de marché.
+- **audit-concurrent** : ton ajusté (« je vais m'en inspirer »), règle du test d'inclusion resserrée, bandeau de version retiré du rapport.
+
 ## 0.2.0 (2026-08-26)
 
 Refonte des rapports après tests réels : le lecteur cible est un dirigeant qui ne connaît pas le web.

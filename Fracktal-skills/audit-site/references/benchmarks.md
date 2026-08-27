@@ -9,9 +9,7 @@ Toutes les conversions en euros ou en pourcentages sont des **ordres de grandeur
 | LCP mobile | ~3,5 s | ≤ 2,5 s | ≤ 1,8 s visé au build |
 | Score Lighthouse perf mobile | 40 à 60 | ≥ 90 | 97-98 constatés sur les sites livrés |
 | Poids page d'accueil | ~2,5 Mo | < 1,5 Mo | < 1 Mo hors vidéo |
-| Trafic organique après refonte propre | stable | +30 à 60 % à 12 mois | +160 % constatés en moyenne à 12 mois sur les refontes Fracktal |
-
-Les chiffres « Fracktal » sont issus des projets livrés par l'agence ; ils servent d'ancre haute, pas de promesse contractuelle.
+| Trafic organique après refonte propre | stable | +30 à 60 % à 12 mois | selon projet |
 
 ## Méthodes de chiffrage du « chiffre qui fait mal »
 

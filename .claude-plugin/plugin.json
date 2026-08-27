@@ -1,7 +1,7 @@
 {
   "name": "fracktal-audit",
   "description": "Auditez votre site comme une agence : vitesse, visibilité Google, conversion, citabilité IA (GEO), et analyse de concurrent orientée bonnes pratiques. Rapports en langage business, quick wins actionnables. Par Fracktal Studio.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "Fracktal Studio",
     "email": "romain@fracktal.io",

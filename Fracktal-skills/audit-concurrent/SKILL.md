@@ -9,11 +9,11 @@ L'utilisateur ne veut pas un contrôle technique du site d'en face : il veut rep
 
 ## Le lecteur
 
-Un fondateur ou dirigeant, pas un développeur. Il veut l'effet « ah, eux ils font ça, c'est malin, je vais faire pareil ». Langage courant, zéro jargon (les règles d'écriture d'audit-site s'appliquent : pas de LCP, canonical, crawler ni codes d'erreur dans le corps du rapport ; les incidents techniques de l'audit ne se racontent pas).
+Un fondateur ou dirigeant, pas un développeur. Il veut l'effet « ah, eux ils font ça, c'est malin, je vais m'en inspirer ». Langage courant, zéro jargon (les règles d'écriture d'audit-site s'appliquent : pas de LCP, canonical, crawler ni codes d'erreur dans le corps du rapport ; les incidents techniques de l'audit ne se racontent pas).
 
 ## Règles dures (non négociables)
 
-1. **La valeur est dans les idées, pas dans les défauts.** Interdiction de rapporter du détail cosmétique sans effet business : texte de remplissage oublié, attributs d'images identiques, reliquats de code. Test d'inclusion pour chaque constat : « est-ce que ça peut amener du business au lecteur ? » Si non, poubelle.
+1. Test d'inclusion pour chaque constat : « est-ce que ça peut amener du business au lecteur ? » Si non, poubelle.
 2. **Explorer le site, pas seulement la page d'accueil.** Les meilleures idées vivent dans les pages intérieures : pages d'offre par cible, outils gratuits, cas clients, comparateurs, assistants. Le déroulé impose la visite.
 3. **Chaque idée copiable cite sa page exacte** (URL visitée pendant l'audit) et dit comment l'adapter chez l'utilisateur. Une bonne pratique sans mode d'emploi est une anecdote.
 4. **Données publiques uniquement.** Pages accessibles, fichiers publics, mesures publiques. Pas de zones connectées, pas de contournement. Le rapport est un outil interne, pas une publication.

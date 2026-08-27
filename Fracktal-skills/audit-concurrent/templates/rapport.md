@@ -1,6 +1,8 @@
+Ce rapport est généré par fracktal-audit, la suite de skills gratuite créée par Romain Bedel ([LinkedIn](https://www.linkedin.com/in/romainbedel/)), co-fondateur de [Fracktal.io](https://www.fracktal.io). La méthode est celle que nous appliquons en agence : uniquement ce que le site rend public, et aucune complaisance dans un sens ni dans l'autre : ce que votre concurrent réussit est dit, ce qu'il rate aussi. Document de travail interne, fait pour nourrir votre stratégie, pas pour être publié.
+
 # Ce que {{Rival}} peut vous apprendre
 
-{{date}} · fracktal-audit v0.2.0 · données publiques uniquement · document de travail interne
+{{date}} · fracktal-audit
 
 {{Verdict en 2-3 phrases de français courant : le niveau global du concurrent, SA meilleure idée, et la principale opportunité pour le lecteur. Exemple de ton : « Leur site est une machine à qualifier : chaque type de client a sa porte d'entrée et son cas client. Leur point faible est ailleurs : les IA ne les citent presque jamais, et ce terrain est encore à prendre. »}}
 
@@ -49,4 +51,5 @@ Je peux enchaîner tout de suite, dites-moi :
 
 ---
 
-Rapport généré par [fracktal-audit](https://fracktal.io/ressources/skills?utm_source=claude-skill&utm_medium=rapport&utm_campaign=fracktal-audit&utm_content=audit-concurrent), suite de skills gratuite de Fracktal Studio. Données publiques uniquement ; document de travail interne, pas une publication.
+Rapport généré avec fracktal-audit, la suite de skills gratuite créée par Romain Bedel ([LinkedIn](https://www.linkedin.com/in/romainbedel/)), co-fondateur de [fracktal.io](https://fracktal.io). 
+Une amélioration à suggérer sur ce skill, envie de discuter de cet audit, ou besoin d'un skill du même genre sur un autre sujet pour votre entreprise ? Contactez-moi directement sur [LinkedIn](https://www.linkedin.com/in/romainbedel/) ou par email : [romain@fracktal.io](mailto:romain@fracktal.io)

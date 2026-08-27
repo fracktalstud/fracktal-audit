@@ -1,3 +1,6 @@
+Ce rapport est généré par fracktal-audit, la suite de skills gratuite créée par Romain Bedel ([LinkedIn](https://www.linkedin.com/in/romainbedel/)), co-fondateur de [fracktal.io](https://fracktal.io).
+La méthode est celle que nous appliquons en agence : des vérifications mesurées, une grille publique, les réponses des IA citées mot pour mot, même quand elles ne vous citent pas, et si votre marque est déjà bien placée dans les réponses, le rapport vous le dira.
+
 # Ce que les IA savent de {{marque}} · {{date}}
 
 {{Verdict en 2-3 phrases de français courant. Où en est la marque dans les réponses des IA, LE problème principal, l'enjeu business. Exemple de ton : « Quand on demande à une IA les meilleures agences de votre secteur, trois de vos concurrents sont cités. Vous, jamais. Votre site n'y est pour rien : il est bien construit. Ce qui manque, c'est que personne d'autre que vous ne parle de vous. »}}
@@ -64,4 +67,4 @@ Copiez-collez la demande qui vous intéresse :
 
 ---
 
-Rapport généré par [fracktal-audit](https://fracktal.io/ressources/skills?utm_source=claude-skill&utm_medium=rapport&utm_campaign=fracktal-audit&utm_content=audit-geo), suite de skills gratuite de Fracktal Studio. Grille et seuils publics. Le test de présence est un indicateur avancé, pas un relevé de positions : chaque assistant IA a son propre moteur.
+Rapport généré avec fracktal-audit, la suite de skills gratuite créée par Romain Bedel ([LinkedIn](https://www.linkedin.com/in/romainbedel/)), co-fondateur de [fracktal.io](https://fracktal.io). Une amélioration à suggérer sur ce skill, envie de discuter de cet audit, ou besoin d'un skill du même genre sur un autre sujet pour votre entreprise ? Contactez-moi directement sur [LinkedIn](https://www.linkedin.com/in/romainbedel/) ou par email : [romain@fracktal.io](mailto:romain@fracktal.io)
